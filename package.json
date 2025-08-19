@@ -1,0 +1,30 @@
+{
+  "name": "@astral/ui",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "dev"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.1",
+    "@types/react": "18.2.0",
+    "@types/react-dom": "18.2.6",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@biomejs/biome": "^2.2.0",
+    "cross-env": "^7.0.3",
+    "jsdom": "^22.0.0",
+    "jsdom-testing-mocks": "1.13.1",
+    "react": "^18.1.0",
+    "react-dom": "^18.1.0",
+    "typescript": "5.2.2",
+    "vite": "^5.4.11",
+    "vitest": "^3.0.4"
+  },
+  "scripts": {
+    "lint": "npm run lint:all --workspaces --if-present",
+    "lint:ci": "npm run lint:ci --workspaces --if-present"
+  }
+}

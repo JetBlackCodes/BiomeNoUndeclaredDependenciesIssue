@@ -1,0 +1,25 @@
+{
+  "name": "@astral/components",
+  "version": "3.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "lint": "biome check --write --diagnostic-level=error",
+    "lint:all": "biome check --write",
+    "lint:ci": "biome check --diagnostic-level=error"
+  },
+  "dependencies": {
+    "@emotion/cache": "^11.13.5",
+    "@emotion/react": "^11.13.5",
+    "@emotion/server": "^11.11.0",
+    "@emotion/styled": "^11.13.5",
+    "@mui/material": "5.13.0"
+  },
+  "peerDependencies": {
+    "react": "^17.0.0 || ^18.0.0",
+    "react-dom": "^17.0.0 || ^18.0.0",
+    "@types/react": "^17.0.0 || ^18.0.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2"
+  }
+}
